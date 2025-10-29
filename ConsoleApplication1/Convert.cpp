@@ -2,19 +2,19 @@
 #include <iostream>
 using namespace std;
 
-// Фіксовані курси відносно UAH
+// Р¤С–РєСЃРѕРІР°РЅС– РєСѓСЂСЃРё РІС–РґРЅРѕСЃРЅРѕ UAH
 const double USD_TO_UAH = 42.0;
 const double EUR_TO_UAH = 45.0;
 
 double convertCurrency(double amount, const string& from, const string& to) {
     double amountInUAH;
 
-    // Конвертація у гривню
+    // РљРѕРЅРІРµСЂС‚Р°С†С–СЏ Сѓ РіСЂРёРІРЅСЋ
     if (from == "USD") amountInUAH = amount * USD_TO_UAH;
     else if (from == "EUR") amountInUAH = amount * EUR_TO_UAH;
-    else amountInUAH = amount; // якщо вже в UAH
+    else amountInUAH = amount; // ГїГЄГ№Г® ГўГ¦ГҐ Гў UAH
 
-    // Конвертація з гривні у потрібну валюту
+    // РљРѕРЅРІРµСЂС‚Р°С†С–СЏ Р· РіСЂРёРІРЅС– Сѓ РїРѕС‚СЂС–Р±РЅСѓ РІР°Р»СЋС‚Сѓ
     if (to == "USD") return amountInUAH / USD_TO_UAH;
     else if (to == "EUR") return amountInUAH / EUR_TO_UAH;
     else return amountInUAH;
