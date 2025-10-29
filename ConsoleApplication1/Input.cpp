@@ -4,12 +4,12 @@
 
 using namespace std;
 void inputData(double& amount, string& fromCurrency, string& toCurrency) {
-    cout << "Ââåä³òü ñóìó: ";
+    cout << "Ð’Ð²ÐµÐ´Ñ–Ñ‚ÑŒ ÑÑƒÐ¼Ñƒ: ";
     cin >> amount;
 
-    cout << "Ââåä³òü âàëþòó, ç ÿêî¿ êîíâåðòóºòå (USD, EUR, UAH): ";
+    cout << "Ð’Ð²ÐµÐ´Ñ–Ñ‚ÑŒ Ð²Ð°Ð»ÑŽÑ‚Ñƒ, Ð· ÑÐºÐ¾Ñ— ÐºÐ¾Ð½Ð²ÐµÑ€Ñ‚ÑƒÑ”Ñ‚Ðµ (USD, EUR, UAH): ";
     cin >> fromCurrency;
 
-    cout << "Ââåä³òü âàëþòó, â ÿêó êîíâåðòóºòå (USD, EUR, UAH): ";
+    cout << "Ð’Ð²ÐµÐ´Ñ–Ñ‚ÑŒ Ð²Ð°Ð»ÑŽÑ‚Ñƒ, Ð² ÑÐºÑƒ ÐºÐ¾Ð½Ð²ÐµÑ€Ñ‚ÑƒÑ”Ñ‚Ðµ (USD, EUR, UAH): ";
     cin >> toCurrency;
 }
